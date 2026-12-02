@@ -27,8 +27,7 @@ Já leva junto o Python, o OCR (Tesseract, com português e inglês) e o Poppler
 
 1. Baixe `Instalar_Central_PDF.exe` em **[Releases](../../releases/latest)** e execute.
 2. O instalador não é assinado digitalmente. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**.
-3. Na pergunta sobre o modo de instalação, escolha **Instalar só pra mim (recomendado)**. Não pede senha de administrador. Não escolha "para todos os usuários": o programa precisa gravar configurações e atualizações na própria pasta.
-4. Escolha os atalhos que quiser deixar marcados: Área de Trabalho, "Abrir no Central PDF" no botão direito dos PDFs e "Enviar para".
+3. Siga as telas. A instalação é só para o seu usuário e não pede senha de administrador. Escolha os atalhos que quiser deixar marcados: Área de Trabalho, "Abrir no Central PDF" no botão direito dos PDFs e "Enviar para".
 
 Para desinstalar: Configurações do Windows › Aplicativos. O desinstalador pergunta se apaga também as suas configurações e a memória do programa.
 
