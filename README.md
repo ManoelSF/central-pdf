@@ -4,7 +4,7 @@ Programas para Windows para o dia a dia de um escritório com PDFs, documentos e
 
 | Programa | Para quê | Arquivo |
 |---|---|---|
-| **Central PDF** | Menu com 16 ferramentas para PDF e arquivos: editar páginas, juntar, preparar para protocolo, bloquear com senha, tarjar dados sensíveis, preencher formulários, comparar (PDF, Word e Excel), converter, buscar, renomear, classificar e enviar para as pastas. Digite o que quer fazer e ele indica a ferramenta. | `Instalar_Central_PDF.exe` (instalador) ou `Central_PDF.zip` |
+| **Central PDF** | Menu com 17 ferramentas para PDF e arquivos: editar páginas, juntar, preparar para protocolo, bloquear com senha e marca d'água, tarjar dados sensíveis, preencher formulários, comparar (PDF, Word e Excel), converter, buscar, renomear, classificar e enviar para as pastas, com IA local opcional. Digite o que quer fazer e ele indica a ferramenta. | `Instalar_Central_PDF.exe` (instalador) ou `Central_PDF.zip` |
 | **Organizador Outlook** | Organiza a Caixa de Entrada do Outlook por regras (pasta e termos como `de:`, `assunto:`, com `and`/`or`/`not`): simula antes, move e desfaz. Precisa do Outlook clássico. | `Organizador_Outlook.zip` |
 | **Renomear Docs** | Confere documentos (atestados, declarações…) um a um: o OCR sugere o nome da pessoa e o tipo, você confirma e ele renomeia e envia para as pastas. | `Renomear_Docs.zip` |
 
@@ -59,9 +59,9 @@ Em **Buscar ação** (Ctrl+K) você digita "dividir", "numerar folhas", "comprim
 - **Juntar PDFs** – em sequência (ordem natural: 1, 2, 3 … 10, 11) ou intercalando frente e verso. Opcional: **índice clicável**, **marcadores** e numeração de folhas (fls. 1/21), para processos e petições.
 - **Preparar para protocolo** – numerar folhas, **numeração Bates** (PROC-000123), reduzir/dividir por tamanho (limite do tribunal), OCR pesquisável, endireitar/girar, páginas por folha, **carimbo, marca d'água e papel timbrado**, **higienizar** o PDF (tira metadados, comentários, anexos e JavaScript antes de enviar) e **blindar** o PDF (vira só imagens, cifrado e sem permissão de alteração; veja “Bloquear e blindar”, abaixo).
 - **Tarjar dados sensíveis** – cobre ou apaga os dados acima em vários arquivos.
-- **Bloquear arquivos** – coloca **senha para abrir** e/ou **bloqueia a edição** de PDF, Word (`.docx`) e Excel (`.xlsx`), e tira o bloqueio de quem sabe a senha. Sempre grava uma cópia; aceita arrastar arquivos e pastas; tem Desfazer.
+- **Bloquear arquivos** – coloca **senha para abrir**, **bloqueia a edição** e/ou carimba uma **marca d'água com o seu logo** em PDF, Word (`.docx`, `.doc`) e Excel (`.xlsx`, `.xls`), e tira o bloqueio para quem sabe a senha. Sempre grava uma cópia; aceita arrastar arquivos e pastas; tem Desfazer.
 - **Formulários** – preenche campos na tela, ou gera um PDF por linha de uma planilha, e **achata** (campos e comentários viram conteúdo fixo).
-- **Comparar arquivos** – mostra o que mudou entre duas versões em **PDF, Word ou Excel**, até de tipos diferentes (a minuta em Word contra o PDF assinado). Lista o que saiu e o que entrou, marca o texto nos PDFs (vermelho o que saiu, verde o que entrou) e gera um relatório em PDF. Em Word compara parágrafos e tabelas; em Excel, célula a célula, com as fórmulas (uma linha inserida não vira “tudo mudou”), e entrega também uma lista das diferenças em Excel. PDF escaneado precisa de OCR antes.
+- **Comparar arquivos** – mostra o que mudou entre duas versões em **PDF, Word ou Excel**, até de tipos diferentes (a minuta em Word contra o PDF assinado). Lista o que saiu e o que entrou, marca o texto nos PDFs (vermelho o que saiu, verde o que entrou) e gera um relatório em PDF. Em Word compara parágrafos e tabelas; em Excel, célula a célula, com as fórmulas (uma linha inserida não vira “tudo mudou”), e entrega também uma lista das diferenças em Excel. PDF escaneado precisa de OCR antes; Word e Excel antigos (`.doc`, `.xls`) precisam do Microsoft Office instalado.
 - **Automatizar em lote** – monte uma receita (sequência de passos), salve e aplique em todos os PDFs de uma pasta; tem modo *simular*.
 
 **Digitalização (scanner)**
@@ -84,6 +84,8 @@ Em **Buscar ação** (Ctrl+K) você digita "dividir", "numerar folhas", "comprim
 
 Os dois recursos rodam no seu computador, só no processador (não precisa de placa de vídeo), e **só são baixados se você pedir**. O programa funciona normalmente sem eles.
 
+A aba **IA no programa**, no fim do menu lateral, reúne tudo: mostra o que está instalado, permite instalar ou remover cada modelo e tem um botão para ir direto a cada lugar em que a IA é usada. Também mostra o que já funciona sem baixar nada: a classificação que aprende com os seus exemplos e a busca de ações (Ctrl+K).
+
 **Busca por significado** – em vez da palavra exata, você descreve o assunto (ex.: "devolver o apartamento alugado antes do prazo") e o programa mostra primeiro as páginas mais parecidas, mesmo escritas de outro jeito.
 
 1. Em **Buscar texto ou nome › Índice de pastas**, marque **Preparar também a busca por significado** e escolha o modelo em **Modelo…** (cerca de 150 MB no modelo rápido; o mais preciso tem cerca de 610 MB e é muito mais lento).
@@ -92,7 +94,7 @@ Os dois recursos rodam no seu computador, só no processador (não precisa de pl
 
 Nomes próprios, números e "frases entre aspas" ganham destaque. É uma ajuda para achar: os resultados vêm por ordem de semelhança e não garantem que nada ficou de fora. PDF escaneado só entra com o OCR ligado.
 
-**IA local** (cerca de 1,1 GB) – instale em **⋯ Mais › IA local opcional…**. Ajuda em três pontos:
+**IA local** (cerca de 1,1 GB) – instale na aba **IA no programa**, em **Instalar / gerenciar…**. Ajuda em três pontos:
 
 - **Criar pastas › Regra com IA** – monta as subpastas a partir de uma descrição em português;
 - **Enviar para as pastas › Mapa de pastas › Montar com IA** – monta o mapa a partir de uma descrição ou de uma lista de pastas;
@@ -104,7 +106,9 @@ Não é um bate-papo sobre os documentos. É um modelo pequeno e **pode errar**,
 
 Duas ferramentas ajudam a mandar um documento que a outra pessoa só pode ver:
 
-- **Bloquear arquivos** (PDF, Word e Excel). A *senha para abrir* criptografa o arquivo. *Bloquear a edição* deixa abrir, mas não alterar; no PDF você escolhe o que continua liberado (imprimir, copiar, editar, anotar). As senhas não ficam guardadas em configuração, log nem arquivo temporário. PDF e a proteção das planilhas do Excel funcionam sem nenhum programa extra. Os arquivos Word e a senha para abrir do Excel usam o **Microsoft Word/Excel instalado** no computador (sem ele, esses arquivos são pulados). O Word só considera os 15 primeiros caracteres da senha de edição.
+- **Bloquear arquivos** (PDF, Word e Excel). A *senha para abrir* criptografa o arquivo. *Bloquear a edição* deixa abrir, mas não alterar; no PDF você escolhe o que continua liberado (imprimir, copiar, editar, anotar). As senhas não ficam guardadas em configuração, log nem arquivo temporário. PDF e a proteção das planilhas `.xlsx` funcionam sem nenhum programa extra. Os arquivos Word, a senha para abrir do Excel e os formatos antigos (`.doc`, `.xls`) usam o **Microsoft Word/Excel instalado** no computador (sem ele, esses arquivos são pulados). De um arquivo antigo, a cópia sai em `.docx` ou `.xlsx`. O Word só considera os 15 primeiros caracteres da senha de edição.
+  - No Word há duas formas de bloquear a edição: **travar o documento** (recomendado; as cópias salvas continuam travadas) ou **só perguntar a senha ao abrir** (quem abre como somente leitura consegue salvar uma cópia e editar).
+  - A **marca d'água** usa a imagem que você escolher, em seis modelos (grade diagonal, uma faixa diagonal, grande no centro, grande na diagonal, pequena no rodapé e pequena no canto), com ajuste de intensidade e miniatura antes de bloquear. Pode ser usada com ou sem senha. No Excel ela vai no cabeçalho: aparece na visualização de página e na impressão.
 - **Blindar** (Preparar para protocolo › Blindar). Transforma o PDF em um PDF **só de imagens**: não há texto para selecionar nem para editar, nem formulário, comentário, anexo, marcador ou metadado. O arquivo é cifrado (AES-256) com as permissões de alteração desligadas. Dá para gravar uma marca d'água nos pixels e escolher a resolução. O programa reabre o resultado, confere tudo e mostra o SHA-256, que serve para provar depois que o arquivo enviado não foi alterado.
 
 **Os limites, sem rodeio.** Bloquear a edição é uma barreira, não um cofre: o bloqueio depende de o programa que abre o arquivo obedecê-lo, e há ferramentas que o ignoram. Só a senha para abrir criptografa de verdade (e quem a tem vê tudo). Blindar dificulta muito, porque não sobra texto para editar, mas não impede: quem tiver tempo pode refazer o texto por OCR. Guarde sempre o original, e divida ou reduza o PDF **antes** de blindar.
@@ -148,7 +152,7 @@ Em computador compartilhado ou com documentos sigilosos, proteja essas pastas co
 
 ## Requisitos
 
-Windows. O instalador do Central PDF precisa de Windows de 64 bits e já traz o resto (exceto o Microsoft Word/Excel, só necessário para bloquear arquivos Word e colocar senha para abrir em Excel). Na versão em ZIP é preciso Python 3.10 ou superior; as bibliotecas (listadas em `requirements.txt` dentro de cada pacote) são instaladas pelo `Instalar_Dependencias.bat`. O código do programa são arquivos `.py`, dentro dos ZIPs e na pasta `app` do instalador.
+Windows. O instalador do Central PDF precisa de Windows de 64 bits e já traz o resto (exceto o Microsoft Word/Excel, só necessário para bloquear arquivos Word, colocar senha para abrir em Excel e ler os formatos antigos `.doc` e `.xls`). Na versão em ZIP é preciso Python 3.10 ou superior; as bibliotecas (listadas em `requirements.txt` dentro de cada pacote) são instaladas pelo `Instalar_Dependencias.bat`. O código do programa são arquivos `.py`, dentro dos ZIPs e na pasta `app` do instalador.
 
 ## Observações
 
