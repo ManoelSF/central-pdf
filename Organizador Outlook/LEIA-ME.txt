@@ -1,0 +1,66 @@
+ORGANIZADOR DE E-MAILS DO OUTLOOK
+=================================
+
+COMO INSTALAR
+  1. Instale o Python 3.10 ou superior (https://www.python.org/downloads/) e MARQUE "Add python.exe to PATH".
+  2. Descompacte esta pasta em qualquer lugar (nao rode de dentro do ZIP).
+  3. De dois cliques em Instalar_Dependencias.bat (instala o pywin32; precisa de internet) e responda S para criar o atalho.
+  4. Para abrir: Abrir Organizador Outlook.bat (ou o atalho).
+  Requisito: Outlook CLASSICO (o "novo Outlook" nao permite automacao).
+  Tambem da para instalar e atualizar por dentro do Central PDF ou do Renomear Docs: Versao > Outros programas.
+
+USAR
+  O programa tem o mesmo visual da Central de PDFs: menu lateral com duas telas,
+  "Pastas e Regras" (monta a lista) e "Organizar" (Simular, Organizar, Desfazer e o
+  registro), a conta no topo e "Salvar configuracoes" no rodape.
+  VISUAL: "Visual do programa" (canto do menu) troca o tema (12 opcoes) e o zoom;
+  o programa reinicia para aplicar. Se o Central PDF estiver neste computador,
+  o organizador comeca com o mesmo tema e zoom dele.
+  1. Clique em "+ Pasta", digite o nome e a regra (um termo por linha), ex.:
+       Pasta: Maria
+       Regra: Maria da Silva Souza
+              38292839
+     Subpastas: selecione a pasta-mae e clique em "+ Subpasta"
+     (ou escreva Clientes/Pessoa 1 no nome para criar as duas de uma vez).
+     DOIS CLIQUES numa pasta editam o nome e a regra; botao direito abre mais
+     opcoes (editar, subpasta, subir/descer, excluir).
+     Pasta-mae sem regra serve so para agrupar as subpastas.
+     REGRAS: cada linha e uma alternativa (OU). Dentro da linha:
+       Maria and contrato            -> precisa ter os dois (em qualquer campo)
+       Maria and not cancelado       -> tem Maria e NAO tem cancelado
+       Maria and contrato or 38292839 -> (Maria E contrato) OU 38292839
+     "and" so vale como palavra separada ("Operando" nao divide).
+     CAMPO: prefixo restringe o termo a um campo (vale mesmo com o campo desmarcado):
+       de:Maria  para:Ana  pessoa:Beto (remetente ou destinatario)
+       assunto:fatura  corpo:contrato  anexo:rescisao
+       Ex.: de:Maria and assunto:contrato  /  Maria and not corpo:spam
+     "not" vale nas duas ordens:  not assunto:Outlook   ou   assunto:not Outlook
+     Sem prefixo, vale a lista "Onde procurar" da tela principal.
+     PERIODO: limita a busca aos e-mails recentes (30/90 dias, 6 meses, 1 ano);
+     fica bem mais rapido em caixas grandes.
+  O programa NAO abre nem consulta o Outlook ao iniciar. So fala com ele quando
+     voce clica em Simular, Organizar, Desfazer, Ler pastas do Outlook, Listar
+     contas ou ao excluir/mover pasta no Outlook. Sem clicar, o Outlook nao abre.
+     "Conta": por padrao usa a conta padrao do Outlook; "Listar contas" mostra as demais.
+  LER PASTAS DO OUTLOOK: o botao "Ler pastas do Outlook" traz para a lista as
+     subpastas que ja existem na Caixa de Entrada (com as subpastas delas), sem
+     regra. Depois e so dar dois cliques em cada uma para escrever a regra. As
+     pastas e regras que voce ja cadastrou nao mudam.
+  ARRASTAR: arraste uma pasta para cima de outra para transformá-la em subpasta, ou
+     para o espaco vazio da lista para leva-la ao nivel principal. O programa
+     pergunta se tambem move a pasta (com os e-mails) no Outlook ou so a lista.
+  EXCLUIR PASTA: pergunta se tira so da lista, ou tambem exclui a pasta no Outlook
+     e MOVE os e-mails para a Caixa de Entrada, ou EXCLUI os e-mails (vao para
+     Itens Excluidos). Se algum e-mail nao puder ser movido, a pasta nao e excluida.
+  DESFAZER: o botao "Desfazer ultima organizacao" devolve para a Caixa de Entrada
+     os e-mails movidos na ultima vez (guarda as 20 ultimas). E-mails que voce ja
+     apagou ou moveu depois nao sao encontrados; as pastas criadas ficam vazias.
+  2. "Simular" mostra o que seria movido, sem mexer em nada.
+  3. "Organizar" move os e-mails da Caixa de Entrada (nada e apagado; pastas
+     que nao existem sao criadas dentro da Caixa de Entrada).
+
+ATUALIZAR
+  Botao "Versao e atualizacao" (canto do menu) > Buscar atualizacao. Suas regras (CONFIGURACAO_OUTLOOK.json) sao preservadas.
+
+DESINSTALAR
+  Apague a pasta do programa (e o atalho da Area de Trabalho).

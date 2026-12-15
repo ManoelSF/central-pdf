@@ -1,0 +1,6 @@
+# configuracoes e dados de cada pessoa ficam fora do repositorio
+*.json
+!versoes.json
+logs/
+__pycache__/
+*.pyc

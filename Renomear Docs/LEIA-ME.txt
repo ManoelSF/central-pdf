@@ -1,0 +1,49 @@
+Renomear Docs
+==================
+
+COMO USAR (primeira vez)
+1) Instale o Python 3.10 ou superior (https://www.python.org/downloads/)
+   e MARQUE "Add python.exe to PATH" na primeira tela do instalador.
+2) Descompacte esta pasta em qualquer lugar (ex.: Documentos). Nao rode de dentro do ZIP.
+3) De dois cliques em  Instalar_Dependencias.bat
+   - instala as bibliotecas Python (esta etapa precisa de internet);
+   - PERGUNTA se voce quer instalar o Tesseract OCR que acompanha o pacote (pasta "ferramentas"); responda S se o
+     computador ainda nao tiver (se ja tiver, o instalador avisa e voce pode responder N). Ele tambem copia o idioma portugues;
+   - o Poppler ja vem na pasta "poppler" (nao precisa instalar; o programa o encontra sozinho).
+4) Para abrir o programa: dois cliques em  Abrir Renomear Docs.bat
+   O instalador pergunta se quer criar um atalho (com o icone do programa) na Area de Trabalho; responda S.
+   O icone tambem aparece na janela e na barra de tarefas (pasta "icones" - nao apague).
+
+NOVIDADES
+- (v2026.11.13.1) TITULOS NO TAMANHO CERTO: os titulos das telas apareciam pequenos (10 pt) porque a fonte padrao do tema sobrepunha a do estilo; agora saem com o tamanho definido (17 pt). Novo programa na lista "Versao > Outros programas": Organizador Outlook.
+- (v2026.11.13) ATUALIZAR ATRAVES DO PROXY DA EMPRESA: o botao "Versao > Buscar atualizacao" agora usa o login do proprio Windows quando o proxy pede autenticacao (erro 407 "Proxy Authentication Required"); nao precisa liberar enderecos nem digitar senha.
+- (v2026.11.12.4) NOMES ACHADOS NO DOCUMENTO: quando o documento tem mais de um nome possivel, aparece uma lista do mais ao menos provavel (planilha, rotulo, nome comum, parecido); clique em um nome para usa-lo.
+- (v2026.11.12.3) TUTORIAL DE 5 PASSOS, pulavel, que abre sozinho na 1a instalacao. Para rever: botao "Tutorial" no topo ou menu Ajuda.
+- (v2026.11.12.2) NOVO NOME: o programa agora se chama RENOMEAR DOCS (antes "Renomeia Atestados") e passa a ser publicado junto com o Central PDF no GitHub. Em "Versao" > "Outros programas..." da para instalar o Central PDF e outros. Suas configuracoes (config.json) continuam na pasta do programa.
+- (v2026.11.12.2) COMECA SEM ARQUIVOS: a pasta agora e opcional; a tela de conferencia abre vazia e voce ARRASTA PDFs, fotos ou pastas para a janela (ou usa "Adicionar arquivos..."). Arrastar na tela de configuracao ja inicia o lote com o que foi solto.
+  NOME PELO TEXTO: alem de "Nome:" e "Paciente:", reconhece "Pessoa:", "Name:", "Patient:", "Funcionario:", "Beneficiario:"... e frases como "Atesto que o Sr. ..." / "Declaro que ...". Ignora o nome do medico.
+  SEM PLANILHA: lista embutida de nomes e sobrenomes comuns (com variacoes de grafia: Souza/Sousa, Stephany/Estefani...) acha o nome mesmo sem rotulo e sem base. A planilha pode ter so uma coluna de nomes (com ou sem cabecalho).
+  LISTA DE NOMES GRANDE: o arquivo nomes_comuns.txt (cerca de 500 KB) traz ~64 mil primeiros nomes dos Censos do IBGE (1930-2010, via datasets-br/prenomes) alem dos sobrenomes comuns; nomes raros valem menos que os comuns. Pode apagar ou editar o arquivo (um nome por linha); sem ele vale uma lista curta embutida.
+  NUMERO DE REGISTRO: o campo (antes "RE") so aparece na conferencia quando a planilha tem essa coluna (Numero de registro, RE, matricula, codigo...). Botao "Criar planilha modelo..." gera um exemplo com NOME e NUMERO DE REGISTRO.
+  REGRAS NOS TIPOS: em "Tipos de documento (sufixos) e regras" cada sufixo pode ter uma regra, ex.: ATESTADO -> atestado or medico; o programa escolhe o tipo sozinho pelo texto (voce ainda troca a mao). Use OR, AND, NOT e parenteses; botao "Testar com o documento aberto".
+- (v2026.11.12) NOVO VISUAL, igual ao do Central PDF: telas de configuracao e de conferencia redesenhadas (cartoes numerados, botao principal sempre visivel, barra de progresso, dicas de teclado), zoom do Windows (125%, 150%) e 12 visuais para escolher (pasteis, rosa, lilas, roxo, escuro...) em "Visual" ou no menu Ajuda. Funciona como antes: renomeia so no fim, nomes com II, III, copia para a rede, desfazer.
+- (v2026.11.11) Clique na miniatura (tela 'qual e a ordem?') para AMPLIAR. SOUZA/SOUSA contam como parecidos na busca do nome. Aceita a base .csv (BASE ATIVOS E INATIVOS.csv, ativos e inativos juntos). Fila de conferencia: o envio so acontece depois do ultimo arquivo; navegacao entre paginas do PDF.
+- (v2026.11.10) BOTAO "BUSCAR ATUALIZACAO" pelo link do Google Drive: clique em "Versao" (canto superior) > "Buscar atualizacao" > "Atualizar agora". So baixa o que mudou; suas configuracoes, logs e ferramentas (Tesseract/Poppler) nao sao tocados e os arquivos antigos ficam em _backup_atualizacao. Para usar outro link: "Link do Drive...". ATENCAO: quem esta com versao ANTERIOR a esta precisa reinstalar uma vez pelo pacote para ganhar o botao.
+- (v2026.10.27) PDF COM VARIAS PAGINAS: botoes "Pagina anterior / Proxima pagina" (ou PageUp / PageDown) trocam a pagina na tela e o OCR le o nome NA pagina que voce esta vendo.
+- (v2026.10.27) ENVIO SO NO FIM: "Renomear" agora apenas confere o arquivo (nada e renomeado nem enviado na hora). Depois do ultimo arquivo o programa pergunta e so entao
+  renomeia e envia tudo para a rede e PROCESSADOS. "Desfazer" durante a conferencia tira da fila; depois do envio ha "Desfazer este envio".
+- (v2026.10.27) MESMA PESSOA EM 2 OU MAIS ARQUIVOS (mesmo nome e tipo): antes de enviar o programa mostra miniaturas e pergunta a ORDEM (1, 2, 3...).
+  O numero 1 fica com o nome normal, o 2 recebe II, o 3 III...
+- (v2026.10.16) Menu Ajuda: versao/atualizacao, logs e caminhos. A planilha de ativos, o Tesseract e o Poppler passam a ser os mesmos dos outros programas.
+- (v2026.10.16) Log em arquivo de cada lote renomeado (ultimas 3 sessoes).
+- (v2026.10.16) NUMERO DE VERSAO no titulo e AVISO DE ATUALIZACAO: botao "i Versao" (ou menu Ajuda) mostra a versao; se houver uma mais nova na
+
+OBSERVACOES
+- O programa ja vem com as OPCOES DE USO pre-configuradas (regras, tolerancias, modos etc.; pasta "padrao").
+  Os campos de PASTAS e de PLANILHA vem vazios: preencha os seus na primeira vez. As suas escolhas ficam salvas
+  nesta pasta, em arquivos .json, e sao proprias de cada pessoa (atualizar o programa nao apaga as suas).
+- Poppler (opcional): so e necessario se marcar "Usar Poppler"; instale e informe a pasta na tela.
+- Rede da empresa com proxy: se o instalador mostrar "407 Proxy Authentication Required", rode no Prompt de Comando:
+    py -3 -m pip install --proxy http://USUARIO:SENHA@ENDERECO_DO_PROXY:PORTA -r requirements.txt
+  (peca o endereco do proxy ao TI) ou instale de uma rede sem proxy.
+- Se algo nao abrir, rode o .bat de abrir; sem o modo silencioso ele mostra a mensagem de erro.

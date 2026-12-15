@@ -1,0 +1,2 @@
+# Dependencias (instale com Instalar_Dependencias.bat)
+pywin32>=306
